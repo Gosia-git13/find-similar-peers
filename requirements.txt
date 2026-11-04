@@ -6,3 +6,4 @@ pandas==2.1.4
 scikit-learn==1.4.2
 numba==0.59.1
 llvmlite==0.42.0
+six==1.17.0
